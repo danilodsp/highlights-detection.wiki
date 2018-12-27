@@ -8,4 +8,6 @@
 
 [[Mahalanobis Distance]]
 
-## Experimental Results
+## Results
+
+[[Experimental Results]]
